@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!--Aos Css-->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!--Aos js-->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!--Bootstrap Css link-->
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <!--Bootstrap js link-->
+    <script src="js/bootstrap.js"></script>
+    <!--Bootstrap Jquery link-->
+    <script src="js/jquery-3.7.1.js"></script>
+    <!-- Css link-->
+    <link rel="stylesheet" href="style.css">
+    <!--Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <style>
+        @media(max-width:480px) {
+            .menu {
+                display: none;
+            }
+
+            .icons {
+                margin-top: 20px;
+                display: flex;
+                justify-content: space-around;
+            }
+
+            .icons,
+            .a {
+                margin-left: 40px;
+            }
+
+            .logo {
+                display: flex;
+                justify-content: center;
+            }
+
+            
+           .aaa {
+                margin-top: -50px;
+            }
+
+            .slider-5 {
+                margin: 10px;
+            }
+
+            .footer-image img {
+                min-width: 200px;
+                border-top-left-radius: 40%;
+                border-bottom-right-radius: 50%;
+                
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!--Menu bar-->
+    <div class="container-fluid menu-section" id="home">
+        <div class="container ">
+            <div class="row p-4">
+                <div class="col-md-3">
+                    <div class="logo pt-1 ">
+                        <img src="image/logo.svg" alt="" class="img-fluid">
+                    </div>
+                </div>
+                <div class="col-6">
+                    <div class="menu ">
+                        <ul class="nav justify-content-center">
+                            <li class="nav-item">
+                                <a class="nav-link " href="#">Homepage</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="schedules.html">Schedules</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Speakers</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link " href="contact.html">Contact</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link " href="documentation.html">Documentation</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="icons d-flex gap-4">
+                        <button class="btn btn-outline-info a">Sign In</button>
+                        <button class="btn btn-info">Sign Up</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--Hero-Section-->
+    <div class="container">
+        <div class="row mt-5">
+            <div class="col-md-6 " data-aos="fade-down" data-aos-easing="linear" data-aos-duration="1500">
+                <p class="ps-4 fs-5 fw-bold pt-5 text-primary">Starts on 16 June 2024</p>
+                <h1 class="fw-bold heading text-light ps-4">User Experience <br>Conference</h1>
+                <p class="fs-4 text-secondary ps-4 pt-2">We offer you a new generation of task and project management
+                    system.
+                    Plan, manage and track.</p>
+
+                <div class="button mt-5">
+                    <button class="btn btn-outline-info px-4 py-3 rounded-5"><i
+                            class="fa-solid fa-calendar text-light"></i> By access pass</button>
+                    <button class="btn btn-info px-4 py-3 rounded-5 ms-2"><i
+                            class="fa-solid fa-calendar text-light"></i> Add to calendar</button>
+                </div>
+
+            </div>
+            <div class="col-md-6 image-box">
+                <div class="row pt-4">
+                    <div class="col-6" data-aos="fade-up" data-aos-duration="3000">
+                        <div class=" text-center">
+                            <p class="bg-warning para px-3 py-2 fs-5 fw-semibold rounded-3">John Karter <br><span
+                                    class="ps-2">4.8
+                                    rating</span></p>
+                        </div>
+                        <div class="image bg-info">
+                            <img src="image/john.png" alt="" class="img-fluid">
+                        </div>
+
+                    </div>
+                    <div class="col-6" data-aos="fade-down" data-aos-easing="linear" data-aos-duration="1500">
+                        <div class="image1 bg-primary">
+                            <img src="image/maria.png" alt="" class="img-fluid ms-2">
+                        </div>
+                        <div class="text-center mt-1">
+                            <p class="bg-info para1 px-3 py-2 fs-5 fw-semibold rounded-3">Mariya John <br><span
+                                    class="ps-2">4.9
+                                    rating</span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--Slider Image-->
+    <div class="container mt-5">
+        <div class="row mt-4 pb-4">
+            <div class="col-md-6">
+                <div data-aos="zoom-in "><img src="image/Slider_1.png" alt="" class="img-fluid ms-4" width="600px"
+                        id="imgb"></div>
+                <div class="div1">
+                    <div class="row mt-3">
+                        <div class="col-3" data-aos="zoom-in-up">
+                            <img src="image/Slider_1.png" alt="" class=" imgs" onclick="abc(this)" class="img-fluid">
+                        </div>
+                        <div class="col-3" data-aos="zoom-in-up">
+                            <img src="image/Slider_2.jpg" alt="" class=" imgs" onclick="abc(this)" class="img-fluid">
+                        </div>
+                        <div class="col-3" data-aos="zoom-in-up">
+                            <img src="image/Slider_3.png" alt="" class=" imgs" onclick="abc(this)" class="img-fluid">
+                        </div>
+                        <div class="col-3" data-aos="zoom-in-up">
+                            <img src="image/Slider_4.jpg" alt="" class=" imgs" onclick="abc(this)" class="img-fluid">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="div ps-5 pt-5">
+                    <h1 class="text-light fw-bold" data-aos="fade-up" data-aos-anchor-placement="center-bottom">Best
+                        Online and Offline <br> Conferences</h1>
+                    <p class="text-secondary pt-3 fs-5" data-aos="fade-up" data-aos-anchor-placement="center-bottom">
+                        Sometimes by accident, sometimes chunks as necessary making this
+                        the first
+                        true generator on the Internet. recently with desktop publishing software like Aldus PageMaker
+                    </p>
+                    <button class="btn btn-outline-primary py-3 px-5 mt-5" data-aos="fade-up"
+                        data-aos-anchor-placement="center-bottom">Upcoming Conferences</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--Slider 2-->
+    <div class="container mt-5 pb-3">
+        <div data-aos="fade-up" class="event">
+            <h1 class="text-center text-light">The Biggest Digital Event in 2026</h1>
+            <p class="text-center text-secondary pt-4 fs-5">Sometimes by accident, sometimes chunks as necessary making
+                this the first true generator on the Internet. <br>
+                recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum was
+                <br>
+                popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages.
+            </p>
+        </div>
+
+        <div class="row mt-5 event1" data-aos="fade-up">
+            <div class="col-1"></div>
+            <div class="col-md-5 bg-primary ticket-image mb-4 box d-flex align-items-center">
+                <div class="">
+                    <img src="image/ticket.png" alt="" class="img-fluid bb">
+                </div>
+            </div>
+            <div class="col-md-5 bg-info d-flex align-items-center justify-content-center box">
+                <div class=" bg-black text-light ticket-prices rounded-4 pb-4">
+                    <h1 class="ps-4 pt-3">Ticket Price</h1>
+                    <div class="row p-4 pb-0 pt-3">
+                        <div class="col-3">
+                            <h2 class="">$100</h2>
+                        </div>
+                        <div class="col-4">
+                            <p class=" fs-4 text-secondary">Early birds</p>
+                        </div>
+                        <div class="col-5">
+                            <p class="pt-2 text-secondary">Until May 20, 2022</p>
+                        </div>
+                    </div>
+                    <div class="row ps-4">
+                        <div class="col-3">
+                            <h2 class="">$150</h2>
+                        </div>
+                        <div class="col-4">
+                            <p class=" fs-4 text-secondary">Early birds</p>
+                        </div>
+                        <div class="col-5">
+                            <p class="pt-2 text-secondary">Until May 20, 2022</p>
+                        </div>
+                    </div>
+                    <div class="text-center"><button class="btn btn-primary form-control py-3" style="width: 90%;">Book
+                            Ticket</button></div>
+                </div>
+            </div>
+            <div class="col-1"></div>
+        </div>
+    </div>
+    <!--Slider 3-->
+    <div class="container-fluid" style="background-color: rgb(9, 9, 9);">
+        <div class="container mt-5 pb-5 pt-5">
+            <div class="row text-light pt-5">
+                <div class="col-1"></div>
+                <div class="col-md-5 pt-4 pb-4" data-aos="fade-right">
+                    <div>
+                        <h1>Previous Year <br> Highlights</h1>
+                        <p class="fs-5 text-secondary pt-4">Many variations of passages of Lorem Ipsum <br> available
+                            but the majority have suffered <br>
+                            alteration in some form injected humour, or <br> randomised words</p>
+                        <div class="row mt-5">
+                            <div class="col-4">
+                                <h1 class="fw-bold">10k+</h1><span class="text-secondary fs-5">Ticket confirmed</span>
+                            </div>
+                            <div class="col-3">
+                                <h1 class="fw-bold">16</h1><span class="text-secondary fs-5">Partners</span>
+                            </div>
+                            <div class="col-4">
+                                <h1 class="fw-bold">150k+</h1><span class="text-secondary fs-5">Participants</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-5 pt-2 pb-4" data-aos="fade-left">
+                    <div class="div">
+                        <img src="image/slide-1.png" alt="" class="img-fluid">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--Slider 4-->
+    <div class="container pt-5 pb-4">
+        <h1 class="text-light text-center" data-aos="fade-up" data-aos-anchor-placement="top-bottom">
+            Upcoming Conference
+        </h1>
+        <div class="row text-light mt-5" data-aos="fade-up" data-aos-anchor-placement="top-bottom">
+            <div class="col">
+                <div style="min-height: 100px; min-width: 100px; background: rgb(11, 10, 10);"
+                    class=" d-flex align-items-center flex-column justify-content-center rounded-4 animation">
+                    <p class="fs-3 fw-semibold "> 19</p>
+                    <p style="margin-top: -20px;" class="text-secondary">APR 2024</p>
+                </div>
+            </div>
+
+            <div class="col">
+                <div style="min-height: 100px; min-width: 100px; background: rgb(11, 10, 10);"
+                    class=" d-flex align-items-center flex-column justify-content-center rounded-4 animation">
+                    <p class="fs-3 fw-semibold "> 20</p>
+                    <p style="margin-top: -20px;" class="text-secondary">MAY 2024</p>
+                </div>
+            </div>
+            <div class="col">
+                <div style="min-height: 100px; min-width: 100px; background: rgb(11, 10, 10);"
+                    class=" d-flex align-items-center flex-column justify-content-center rounded-4 animation">
+                    <p class="fs-3 fw-semibold "> 21</p>
+                    <p style="margin-top: -20px;" class="text-secondary">AUG 2024</p>
+                </div>
+            </div>
+            <div class="col">
+                <div style="min-height: 100px; min-width: 100px; background: rgb(11, 10, 10);"
+                    class=" d-flex align-items-center flex-column justify-content-center rounded-4 animation">
+                    <p class="fs-3 fw-semibold "> 22</p>
+                    <p style="margin-top: -20px;" class="text-secondary">SEP 2024</p>
+                </div>
+            </div>
+            <div class="col">
+                <div style="min-height: 100px; min-width: 100px; background: rgb(11, 10, 10);"
+                    class=" d-flex align-items-center flex-column justify-content-center rounded-4 animation">
+                    <p class="fs-3 fw-semibold "> 23</p>
+                    <p style="margin-top: -20px;" class="text-secondary">NOV 2024</p>
+                </div>
+            </div>
+            <div class="col">
+                <div style="min-height: 100px; min-width: 100px; background: rgb(11, 10, 10);"
+                    class=" d-flex align-items-center flex-column justify-content-center rounded-4 animation">
+                    <p class="fs-3 fw-semibold "> 24</p>
+                    <p style="margin-top: -20px;" class="text-secondary">DEC 2024</p>
+                </div>
+            </div>
+            <div class="col">
+                <div style="min-height: 100px; min-width: 100px; background: rgb(11, 10, 10);"
+                    class=" d-flex align-items-center flex-column justify-content-center rounded-4 animation">
+                    <p class="fs-3 fw-semibold "> 25</p>
+                    <p style="margin-top: -20px;" class="text-secondary">JAN 2025</p>
+                </div>
+            </div>
+            <div class="col">
+                <div style="min-height: 100px; min-width: 100px; background: rgb(11, 10, 10);"
+                    class=" d-flex align-items-center flex-column justify-content-center rounded-4 animation">
+                    <p class="fs-3 fw-semibold "> 26</p>
+                    <p style="margin-top: -20px;" class="text-secondary">MARCH 2025</p>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-1"></div>
+                <div class="col-10 mt-5 border border-1 border-info-subtle rounded-5">
+                    <div class="row  mt-5 mb-5" data-aos="fade-up" data-aos-anchor-placement="top-bottom">
+                        <div class="col-md-4">
+                            <h3 class="ps-4 pt-2">The Conference Construct Millennial</h3>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="div">
+                                <img src="image/profile-1.png" alt="" class="img-fluid " width="100px">
+                                <img src="image/profile-3.png" alt="" class="img-fluid " width="100px"
+                                    style="margin-left: -7%;">
+
+                            </div>
+
+                        </div>
+                        <div class="col-md-3">
+                            <p class="pt-4 fs-5 text-secondary">Speech by <br> <span
+                                    class="text-light fs-4 fw-semibold">Reena John Lorance </span></p>
+                        </div>
+                        <div class="col-md-2">
+                            <button class="btn btn-outline-primary px-4 py-2 mt-4">Book Ticket</button>
+                        </div>
+                    </div>
+                    <div class="border border-info"></div>
+                    <div class="row mt-5 mb-5" data-aos="fade-up" data-aos-anchor-placement="top-bottom">
+                        <div class="col-md-4">
+                            <h3 class="ps-4 pt-4">Local Business Global Event</h3>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="div">
+                                <img src="image/profile-2.png" alt="" class="img-fluid ms-5" width="100px">
+
+                            </div>
+
+                        </div>
+                        <div class="col-md-3">
+                            <p class="pt-4 fs-5 text-secondary ">Speech by <br> <span
+                                    class="text-light fs-4 fw-semibold">Martin Luthar </span></p>
+                        </div>
+                        <div class="col-md-2">
+                            <button class="btn btn-outline-primary px-4 py-2 mt-4">Book Ticket</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <!--Slider 5-->
+    <div class="container">
+        <div class="row mt-5 mb-5 border border-primary rounded-5 slider-5">
+            <div class="col-1"></div>
+            <div class="col-md-4" data-aos="fade-right">
+                <div class="footer-image">
+                    <img src="image/john (1).png" alt="" class="img-fluid bg-info">
+                </div>
+            </div>
+            <div class="col-md-7 pt-5" data-aos="fade-left">
+                <h1 class="text-light pt-3" style="font-size: 50px;">What Our <br>Attendees Say</h1>
+                <p class="text-secondary fs-5 pt-4">Lorem ipsum dolor sit amet consectetur adipisicing elit. Impedit
+                    labore accusantium <br> consequatur nisi
+                    quod adipisci aspernatur repellat tenetur soluta! Illum. Lorem amit<br> sit amet, consectetur
+                    adipisicing elit.</p>
+                <div class="row mt-5">
+                    <div class="col-2 attendees">
+                        <img src="image/profile-3.png" alt="" class="img-fluid" width="100px">
+                    </div>
+                    <div class="col-md-4">
+                        <p class="text-light fs-4 fw-semibold mt-2">Jordhan Daniyal <br>
+                            <span class="text-warning"><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                                    class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--Slider 6-->
+    <div class="container mb-5 pt-5">
+        <div class="row pt-5 border m-5 rounded-5" style="background: linear-gradient(rgba(255,255,255,.1));">
+            <div class="col-1"></div>
+            <div class="col-md-5">
+                <img src="image/ticket (1).png" alt="" class="img-fluid">
+            </div>
+            <div class="col-md-5 pt-5 aaa">
+                <h1 class="pt-5 text-light fs-1">Become a Part of <br>the Digital Evolution !</h1>
+                <div class="a">
+                    <button class="btn btn-outline-info px-3 py-3 mb-3 fs-3  fw-semibold text-light mt-4">Book
+                        Ticket</button>
+                </div>
+            </div>
+            <div class="col-1"></div>
+        </div>
+    </div>
+    <!--Footer-->
+    <div class="container-fluid menu-section pb-4">
+        <div class="container ">
+            <div class="row p-4">
+                <div class="col-1"></div>
+                <div class="col-md-2">
+                    <div class="logo1 pt-1 ">
+                        <img src="image/logo.svg" alt="" class="img-fluid">
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="menu">
+                        <ul class="nav justify-content-center">
+                            <li class="nav-item">
+                                <a class="nav-link " href="#">Homepage</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Schedules</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Speakers</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link " href="">Contact</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link " href="">Documentation</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="icons d-flex gap-2 text-primary fs-2">
+                        <div class="icon"><i class="fa-brands fa-facebook-f"></i></div>
+                        <div class="icon"> <i class="fa-brands fa-linkedin-in"></i></div>
+                        <div class="icon"><i class="fa-brands fa-instagram"></i></div>
+                        <div class="icon"><i class="fa-brands fa-twitter"></i></div>
+                    </div>
+                </div>
+            </div>
+            <div class="border border-info mt-4"></div>
+        </div>
+
+    </div>
+    <!--footer-->
+    <div class="container">
+        <div class="row mt-5 pb-5">
+            <div class="col-md-4">
+                <p class="text-light fs-5">© All rights reserved. Templates <br>
+
+                    Distributed by Shikhar Maurya</p>
+            </div>
+            <div class="col-md-3">
+                <p class="text-secondary fs-4"> Subscribe Newsletter</p>
+            </div>
+            <div class="col-md-5">
+                <div class="input-group">
+                    <input class="bg-black form-control py-3 text-light" type="text"
+                        placeholder="Email Address*"><button class="btn btn-outline-primary px-4">Subscribe</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        AOS.init();
+    </script>
+    <script>
+        function abc(x) {
+            document.querySelector("#imgb").src = x.src
+            x.style.border = "3px solid green"
+        }
+        function abc1(y) {
+            document.querySelector("#imgb").src = "image/Slider_1.png"
+            y.style.border = "3px solid red"
+        }
+    </script>
+</body>
+
+</html>

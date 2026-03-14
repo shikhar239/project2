@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!--Aos Css-->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!--Aos js-->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!--Bootstrap Css link-->
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <!--Bootstrap js link-->
+    <script src="js/bootstrap.js"></script>
+    <!--Bootstrap Jquery link-->
+    <script src="js/jquery-3.7.1.js"></script>
+    <!-- Css link-->
+    <link rel="stylesheet" href="style.css">
+    <!--Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <style>
+        .div {
+            height: 60px;
+            width: 60px;
+            background: linear-gradient(rgba(39, 61, 221, 0.4));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+        }
+    </style>
+</head>
+
+<body>
+    <!--Menu bar-->
+    <div class="container-fluid menu-section" id="home">
+        <div class="container ">
+            <div class="row p-4">
+                <div class="col-3">
+                    <div class="logo pt-1 ">
+                        <img src="image/logo.svg" alt="" class="img-fluid">
+                    </div>
+                </div>
+                <div class="col-6">
+                    <div class="menu ">
+                        <ul class="nav justify-content-center">
+                            <li class="nav-item">
+                                <a class="nav-link " href="index.html">Homepage</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="schedules.html">Schedules</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Speakers</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link " href="contact.html">Contact</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link " href="documentation.html">Documentation</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-3">
+                    <div class="icons d-flex gap-4">
+                        <button class="btn btn-outline-info">Sign In</button>
+                        <button class="btn btn-info">Sign Up</button>
+                        <div class="fs-4"><i class="fa-solid fa-sun text-light"></i></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--Event-->
+    <div class="container">
+        <div class="row pt-5">
+            <div class="col-md-6 ps-5">
+                <h1 class="text-light fw-semibold" style="font-size: 45px;">Contact Us</h1>
+                <p class="text-secondary fs-5 pt-4">Discover a wealth of insightful materials meticulously <br> crafted
+                    to
+                    provide you with a comprehensive understanding <br>of the latest trends.</p>
+            </div>
+            <div class="col-md-5">
+                <div class="float-end pt-5">
+                    <a href="index.html"><button class="btn text-info fs-5" style="margin-top: -7px;">Home</button></a>
+                    <span class="text-light fs-4"> > Schedules</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container ">
+        <div class="row mt-5 pt-5 pb-5">
+            <div class="col-1"></div>
+            <div class="col-md-5">
+                <div class="row">
+                    <div class="col-3">
+                        <div class="div"><i class="fa-solid fa-envelope text-light fs-3"></i></div>
+                    </div>
+                    <div class="col-9">
+                        <h1 class="text-light">Email US</h1>
+                        <p class="text-secondary fs-5">Please feel free to drop us a line. <br>We will respond as soon
+                            as <br>possible.</p>
+                        <div class=" fs-5 fw-semibold"><a href="#">Leave a message →</a></div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-5">
+                <div class="row">
+                    <div class="col-3">
+                        <div class="div"><i class="fa-solid fa-hand-holding-medical text-light fs-3"></i></div>
+                    </div>
+                    <div class="col-9">
+                        <h1 class="text-light">Careers</h1>
+                        <p class="text-secondary fs-5">Please feel free to drop us a line. <br>We will respond as soon
+                            as <br>possible.</p>
+                        <div class=" fs-5 fw-semibold"><a href="#">Leave an application →</a></div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-1"></div>
+        </div>
+    </div>
+    <!--Map-->
+    <div class="container pb-5">
+        <div class="row mt-5 pb-5">
+            <iframe class="rounded-5"
+                src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d14230.13609891241!2d80.95394669999999!3d26.91827985!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sin!4v1772395159744!5m2!1sen!2sin"
+                width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </div>
+    <div class="border border-info"></div>
+    <!--form-->
+    <div class="container">
+        <div class="row mt-4 pt-5 pb-5">
+            <div class="col-md-6">
+                <h1 class="text-light">Get Online <br> Consultation</h1>
+                <div class="row">
+                    <div class="col-6">
+                        <div class="form-group pt-5">
+                            <label for="first name" class="text-secondary pb-3  fw-semibold">First Name*</label>
+                            <input class="form-control bg-black text-light border border-info py-2" type="text">
+                        </div>
+                        <div class="form-group pt-4">
+                            <label for="email" class="text-secondary pb-3 fw-semibold">Email address*</label>
+                            <input class="form-control bg-black text-light border border-info py-2" type="text">
+                        </div>
+                        <div class="form-group pt-4">
+                            <label for="date" class="text-secondary pb-3  fw-semibold">Date*</label>
+                            <input class="form-control bg-black text-light border border-info py-2" type="date">
+                        </div>
+                    </div>
+                    <div class="col-6">
+                        <div class="form-group pt-5">
+                            <label for="last name" class="text-secondary pb-3  fw-semibold">Last Name*</label>
+                            <input class="form-control bg-black text-light border border-info py-2" type="text">
+                        </div>
+                        <div class="pt-4">
+                            <label for="Specialist" class="text-secondary  fw-semibold">Specialist*</label><br>
+                            <select name="" id="" class="form-select mt-3 bg-black text-light border border-info py-2">
+                                <option class="" value="">Choose a specialist</option>
+                                <option class="form-control" value="">Choose a specialist</option>
+                                <option class="form-control" value="">Exotic Cuisine</option>
+                                <option class="form-control" value="">French Desserts</option>
+                                <option class="form-control" value="">Choose a specialist</option>
+                            </select>
+                        </div>
+                        <div class="form-group pt-4">
+                            <label for="time" class="text-secondary pb-3  fw-semibold">Time*</label>
+                            <input class="form-control bg-black text-light border border-info py-2" type="time">
+                        </div>
+                    </div>
+                    <div class="mt-5 form-group">
+                        <button class="btn btn-primary px-4 py-2 form-control fs-4">Make an appointment</button>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="">
+                    <img src="image/contact.jpg" alt="" class="img-fluid">
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--office-section-->
+    <div class="container">
+        <div class="row mt-5">
+            <div class="col-4">
+                <h1 class="text-light">Pune Head <br> Office</h1>
+
+            </div>
+            <div class="col-4">
+                <p class="text-secondary fs-3">4292 Mapleview Drive <br> Greenfield <br> Zip code 38230</p>
+            </div>
+            <div class="col-4">
+                <p class="text-secondary fs-3"><a href="">headoffice@symposium.com </a><br>
+                    <span class="text-primary">Call - :</span><a href="">
+                    842-998-8359</a></p>
+            </div>
+        </div>
+    </div>
+    
+    <div class="container">
+        <div class="border border-info mt-4"></div>
+    </div>
+    <!--office-section-->
+     <div class="container">
+        <div class="row mt-5 pb-5">
+            <div class="col-4">
+                <h1 class="text-light">Bengaluru<br> Office</h1>
+
+            </div>
+            <div class="col-4">
+                <p class="text-secondary fs-3">3502 Marcus Street <br> Geraldine <br> Zip code 35974</p>
+            </div>
+            <div class="col-4">
+                <p class="text-secondary fs-3"><a href="">Office@symposium.com</a><br>
+                    <span class="text-primary">Call - :</span><a href="">
+                    842-998-8359</a></p>
+            </div>
+        </div>
+    </div>
+
+    <!--Slider 6-->
+    <div class="container mb-5 pt-5">
+        <div class="row pt-5 border m-5 rounded-5" style="background: linear-gradient(rgba(255,255,255,.1));">
+            <div class="col-1"></div>
+            <div class="col-md-5">
+                <img src="image/ticket (1).png" alt="" class="img-fluid">
+            </div>
+            <div class="col-md-5  pt-5">
+                <h1 class="pt-5 text-light" style="font-size: 40px;">Become a Part of <br>the Digital Evolution !</h1>
+                <div class="">
+                    <button class="btn btn-outline-info px-3 py-3 w-50 fs-3 fw-semibold text-light mt-4">Book
+                        Ticket</button>
+                </div>
+            </div>
+            <div class="col-1"></div>
+        </div>
+    </div>
+    <!--Footer-->
+    <div class="container-fluid menu-section pb-4">
+        <div class="container ">
+            <div class="row p-4">
+                <div class="col-1"></div>
+                <div class="col-2">
+                    <div class="logo pt-1 ">
+                        <img src="image/logo.svg" alt="" class="img-fluid">
+                    </div>
+                </div>
+                <div class="col-6">
+                    <div class="menu ">
+                        <ul class="nav justify-content-center">
+                            <li class="nav-item">
+                                <a class="nav-link " href="#">Homepage</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Schedules</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#">Speakers</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link " href="">Contact</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link " href="">Documentation</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-3">
+                    <div class="icons d-flex gap-2 text-primary fs-2">
+                        <div class="icon"><i class="fa-brands fa-facebook-f"></i></div>
+                        <div class="icon"> <i class="fa-brands fa-linkedin-in"></i></div>
+                        <div class="icon"><i class="fa-brands fa-instagram"></i></div>
+                        <div class="icon"><i class="fa-brands fa-twitter"></i></div>
+                    </div>
+                </div>
+            </div>
+            <div class="border border-info mt-4"></div>
+        </div>
+
+    </div>
+    <!--footer-->
+    <div class="container">
+        <div class="row mt-5 pb-5">
+            <div class="col-md-4">
+                <p class="text-light fs-5">© All rights reserved. Templates <br>
+
+                    Distributed by Shikhar Maurya</p>
+            </div>
+            <div class="col-md-3">
+                <p class="text-secondary fs-4"> Subscribe Newsletter</p>
+            </div>
+            <div class="col-md-5">
+                <div class="input-group">
+                    <input class="bg-black form-control py-3 text-light" type="text"
+                        placeholder="Email Address*"><button class="btn btn-outline-primary px-4">Subscribe</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        AOS.init();
+    </script>
+
+</body>
+
+</html>
